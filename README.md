@@ -2,7 +2,22 @@
 
 ![Flame text gif with text: "The Github Profile Of usrrname"](https://github.com/user-attachments/assets/b92953b8-9517-49c3-8566-d85d1debe57f)
 
-Hello, this is a repo with small sketches and side projects.
+Hello there, this is a repo with small sketches and side projects.
+
+Values: Learning, community, autonomy, variety
+
+Professional interests:
+- developer experience
+- getting shit done
+- kindness and trust leads to high psychological safety
+
+Hobbies & Interests
+- homeserver with raspberry pi 4
+- reading and writing aka. shitposting about gotchas in software development
+- trying every tool I can get my hands on
+- self help and communication
+
+I contribute/maintain integrations and dev env setup dor 🔐 a12nserver - A12nServer - A ready-to-launch identity, authentication and authorization server.
 
 ### Most Viewed Blogposts
 - ["Dissecting the hell that is Jest setup with ESM and Typescript](https://jenchan.biz/blog/dissecting-the-hell-jest-setup-esm-typescript-setup)
@@ -20,7 +35,7 @@ Hello, this is a repo with small sketches and side projects.
 - [Codepen](https://codepen.io/usrrname)
 - [LinkedIn](https://www.linkedin.com/in/jennifer7chan/)
 - [12 Dev Types Breakdown](https://www.12types.dev/quiz/results/assassin:75-telepath:40-tank:40-hunter:40-wizard:33-ranger:100-healer:0-mechanic:66-ghost:0-shapeshifter:66-sage:33-rogue:60--Jen#.Yc3YxUVX37h.twitter)
-
+[![@usrrname's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=usrrname&theme=0)](https://git-wrapped.com/2026/usrrname)
 <img src="https://algora.io/og/user/usrrname" alt="Algora profile for usrrname"/>
 
 <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=6406037" target="_blank" style="display: block" align="center">
@@ -30,4 +45,3 @@ Hello, this is a repo with small sketches and side projects.
   </picture>
 </a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=24F722&vCenter=true&width=435&lines=Developer%2C+develop+thyself)](https://git.io/typing-svg)
