@@ -6,19 +6,6 @@ Hello there, this is a repo with small sketches and side projects.
 
 Values: Learning, community, autonomy, variety
 
-Professional interests:
-- developer experience
-- getting shit done
-- kindness and trust leads to high psychological safety
-
-Hobbies & Interests
-- homeserver with raspberry pi 4
-- reading and writing aka. shitposting about gotchas in software development
-- trying every tool I can get my hands on
-- self help and communication
-
-I contribute/maintain integrations and dev env setup dor 🔐 a12nserver - A12nServer - A ready-to-launch identity, authentication and authorization server.
-
 ### Most Viewed Blogposts
 - ["Dissecting the hell that is Jest setup with ESM and Typescript](https://jenchan.biz/blog/dissecting-the-hell-jest-setup-esm-typescript-setup)
 - ["Removing Accidentally Committed Files From Remote History"](https://jenchan.biz/blog/removing-accidentally-committed-files-from-remote-history)
